@@ -9,7 +9,7 @@ git clone https://github.com/isel-leic-pi/1819i-EE-42190
 cd 1819i-EE-42190/
 ```
 ```{
-git checkout EE
+git checkout TrabEE
 ```
 ```{
 npm install
